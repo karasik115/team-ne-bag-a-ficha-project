@@ -34,7 +34,7 @@
 | 03 | Определение целевой аудитории | [report.md](practical-works/practical-work-03/report.md) | [assets](practical-works/practical-work-03/assets/) |
 | 04 | Выявление функциональных требований методом мозгового штурма | [report.md](practical-works/practical-work-04/report.md) | [assets](practical-works/practical-work-04/assets/) |
 | 05 | Разработка интерфейса | [report.md](practical-works/practical-work-05/report.md) | [assets](practical-works/practical-work-05/assets/) |
-| 06 | Разработка прототипа | [report.md](practical-works/practical-work-06/report.md) | [Прототип](practical-works/practical-work-06/src/index.html) · [Скриншоты](practical-works/practical-work-06/assets/) |
+| 06 | Разработка прототипа | [report.md](practical-works/practical-work-06/report.md) | [assets](practical-works/practical-work-06/assets/) |
 | 07 | Проверка прототипа и доработка | [report.md](practical-works/practical-work-07/report.md) | [src](practical-works/practical-work-07/src/) |
 | 08 | Подготовка и защита итогового решения | [report.md](practical-works/practical-work-08/report.md) | [src](practical-works/practical-work-08/src/) |
 
